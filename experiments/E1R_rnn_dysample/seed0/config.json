@@ -1,0 +1,20 @@
+{
+  "exp": "E1R",
+  "seed": 0,
+  "cache_dir": "/scratch/$USER/nyuv2_cache",
+  "out_dir": "experiments/E1R_rnn_dysample/seed0",
+  "epochs": 300,
+  "patience": 20,
+  "min_delta": 0.0001,
+  "batch_size": 16,
+  "lr": 0.001,
+  "wd": 0.01,
+  "workers": 6,
+  "max_steps": 0,
+  "time_budget_h": 12.275,
+  "params": 1087177,
+  "arch": {
+    "up": "dysample",
+    "rnn": "gru"
+  }
+}
