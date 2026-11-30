@@ -1,0 +1,20 @@
+{
+  "exp": "E0R",
+  "seed": 0,
+  "cache_dir": "/scratch/$USER/nyuv2_cache",
+  "out_dir": "experiments/E0R_rnn_bilinear/seed0",
+  "epochs": 300,
+  "patience": 20,
+  "min_delta": 0.0001,
+  "batch_size": 16,
+  "lr": 0.001,
+  "wd": 0.01,
+  "workers": 6,
+  "max_steps": 0,
+  "time_budget_h": 13.6,
+  "params": 1059721,
+  "arch": {
+    "up": "bilinear",
+    "rnn": "gru"
+  }
+}

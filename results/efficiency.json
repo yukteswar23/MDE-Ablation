@@ -1,0 +1,37 @@
+{
+  "device": "cpu",
+  "threads": 4,
+  "runs": 40,
+  "input": [
+    1,
+    3,
+    240,
+    320
+  ],
+  "models": {
+    "E0": {
+      "params": 897929,
+      "macs_G": 0.81446976,
+      "latency_ms_median": 33.70115353027359,
+      "latency_ms_p90": 40.30661239521578
+    },
+    "E0R": {
+      "params": 1059721,
+      "macs_G": 0.82724928,
+      "latency_ms_median": 39.006918523227796,
+      "latency_ms_p90": 45.95683903316967
+    },
+    "E1": {
+      "params": 925385,
+      "macs_G": 0.8736672,
+      "latency_ms_median": 45.19704947597347,
+      "latency_ms_p90": 50.495669798692695
+    },
+    "E1R": {
+      "params": 1087177,
+      "macs_G": 0.88644672,
+      "latency_ms_median": 48.62728901207447,
+      "latency_ms_p90": 56.11668125493452
+    }
+  }
+}

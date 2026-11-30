@@ -1,0 +1,20 @@
+{
+  "exp": "E0",
+  "seed": 0,
+  "cache_dir": "/scratch/$USER/nyuv2_cache",
+  "out_dir": "experiments/E0_baseline/seed0",
+  "epochs": 300,
+  "patience": 20,
+  "min_delta": 0.0001,
+  "batch_size": 16,
+  "lr": 0.001,
+  "wd": 0.01,
+  "workers": 6,
+  "max_steps": 0,
+  "time_budget_h": 5.7,
+  "params": 897929,
+  "arch": {
+    "up": "bilinear",
+    "rnn": "none"
+  }
+}

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+logs/
+# large resumable training state; only best.pt (the evaluated checkpoint) is versioned
+last.pt
+TRAINING_DONE
+EVAL_DONE
+.ipynb_checkpoints/
