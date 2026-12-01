@@ -139,6 +139,14 @@ results/                 summary.md, efficiency.json, figures/
 
 ## Reproducing
 
+### Separate recurrent probabilistic experiment
+
+The separate three-seed comparison of one-step control versus three-step
+shared ConvGRU refinement, including its checkpoints, Slurm output, Plaksha
+CPU/GPU benchmarks, and paper comparison figures, is documented in
+[`experiments/recurrent_probabilistic/`](experiments/recurrent_probabilistic/README.md).
+It is independent of the four-model E0/E0R/E1/E1R ablation above.
+
 ```bash
 pip install -r requirements.txt
 
