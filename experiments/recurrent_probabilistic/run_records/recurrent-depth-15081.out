@@ -1,0 +1,172 @@
+Using Python: /home/haridas.mahato.ug24/.venv/bin/python
+Python 3.13.5
+PyTorch 2.13.0+cu130 CUDA available: True
+Starting control, seed 0 at 2026-11-20T01:11:21+05:30
+control ep 1/25 loss -0.4308 val AbsRel 0.2851 coverage95 0.926
+control ep 2/25 loss -0.7700 val AbsRel 0.2346 coverage95 0.913
+control ep 3/25 loss -0.9859 val AbsRel 0.2237 coverage95 0.896
+control ep 4/25 loss -1.1632 val AbsRel 0.2030 coverage95 0.831
+control ep 5/25 loss -1.3138 val AbsRel 0.1958 coverage95 0.835
+control ep 6/25 loss -1.4326 val AbsRel 0.1943 coverage95 0.815
+control ep 7/25 loss -1.5326 val AbsRel 0.1932 coverage95 0.770
+control ep 8/25 loss -1.6178 val AbsRel 0.1886 coverage95 0.733
+control ep 9/25 loss -1.6863 val AbsRel 0.1836 coverage95 0.753
+control ep 10/25 loss -1.7597 val AbsRel 0.1794 coverage95 0.723
+control ep 11/25 loss -1.8157 val AbsRel 0.1851 coverage95 0.713
+control ep 12/25 loss -1.8749 val AbsRel 0.1791 coverage95 0.696
+control ep 13/25 loss -1.9319 val AbsRel 0.1790 coverage95 0.666
+control ep 14/25 loss -1.9807 val AbsRel 0.1744 coverage95 0.689
+control ep 15/25 loss -2.0280 val AbsRel 0.1765 coverage95 0.668
+control ep 16/25 loss -2.0723 val AbsRel 0.1781 coverage95 0.662
+control ep 17/25 loss -2.1061 val AbsRel 0.1750 coverage95 0.649
+control ep 18/25 loss -2.1463 val AbsRel 0.1752 coverage95 0.640
+control ep 19/25 loss -2.1747 val AbsRel 0.1737 coverage95 0.628
+control ep 20/25 loss -2.2052 val AbsRel 0.1732 coverage95 0.627
+control ep 21/25 loss -2.2252 val AbsRel 0.1725 coverage95 0.631
+control ep 22/25 loss -2.2415 val AbsRel 0.1715 coverage95 0.615
+control ep 23/25 loss -2.2523 val AbsRel 0.1720 coverage95 0.624
+control ep 24/25 loss -2.2603 val AbsRel 0.1719 coverage95 0.621
+control ep 25/25 loss -2.2610 val AbsRel 0.1719 coverage95 0.611
+final test: {'AbsRel': 0.1783934235572815, 'RMSE': 0.6229547262191772, 'RMSElog': 0.2287379801273346, 'd1': 0.7222814559936523, 'd2': 0.9217895865440369, 'd3': 0.9776058197021484, 'log_depth_nll': 1.1855113453592034, 'coverage95': 0.622982004982069, 'mean_sigma_log': 0.10446380290689819}
+saved checkpoint and logs under /scratch/haridas.mahato.ug24/project/monocular_depth_estimation/recurrent_probabilistic/control_seed0
+Starting recurrent, seed 0 at 2026-11-20T02:02:30+05:30
+recurrent ep 1/25 loss -0.3853 val AbsRel 0.2933 coverage95 0.924
+recurrent ep 2/25 loss -0.7241 val AbsRel 0.2385 coverage95 0.934
+recurrent ep 3/25 loss -0.9557 val AbsRel 0.2244 coverage95 0.937
+recurrent ep 4/25 loss -1.1430 val AbsRel 0.2122 coverage95 0.889
+recurrent ep 5/25 loss -1.2782 val AbsRel 0.1955 coverage95 0.896
+recurrent ep 6/25 loss -1.3981 val AbsRel 0.2047 coverage95 0.792
+recurrent ep 7/25 loss -1.5021 val AbsRel 0.1981 coverage95 0.846
+recurrent ep 8/25 loss -1.5912 val AbsRel 0.2033 coverage95 0.752
+recurrent ep 9/25 loss -1.6639 val AbsRel 0.2035 coverage95 0.762
+recurrent ep 10/25 loss -1.7388 val AbsRel 0.1966 coverage95 0.724
+recurrent ep 11/25 loss -1.8000 val AbsRel 0.1962 coverage95 0.753
+recurrent ep 12/25 loss -1.8542 val AbsRel 0.1966 coverage95 0.742
+recurrent ep 13/25 loss -1.9065 val AbsRel 0.1976 coverage95 0.713
+recurrent ep 14/25 loss -1.9600 val AbsRel 0.2046 coverage95 0.703
+recurrent ep 15/25 loss -2.0065 val AbsRel 0.2027 coverage95 0.683
+recurrent ep 16/25 loss -2.0530 val AbsRel 0.2037 coverage95 0.686
+recurrent ep 17/25 loss -2.0966 val AbsRel 0.2009 coverage95 0.680
+recurrent ep 18/25 loss -2.1367 val AbsRel 0.2003 coverage95 0.692
+recurrent ep 19/25 loss -2.1705 val AbsRel 0.2033 coverage95 0.675
+recurrent ep 20/25 loss -2.1997 val AbsRel 0.2048 coverage95 0.680
+recurrent ep 21/25 loss -2.2243 val AbsRel 0.2035 coverage95 0.703
+recurrent ep 22/25 loss -2.2416 val AbsRel 0.2047 coverage95 0.664
+recurrent ep 23/25 loss -2.2522 val AbsRel 0.2072 coverage95 0.670
+recurrent ep 24/25 loss -2.2601 val AbsRel 0.2046 coverage95 0.681
+recurrent ep 25/25 loss -2.2616 val AbsRel 0.2048 coverage95 0.668
+final test: {'AbsRel': 0.2108885794878006, 'RMSE': 0.6968501210212708, 'RMSElog': 0.2526560127735138, 'd1': 0.6587964296340942, 'd2': 0.9001854658126831, 'd3': 0.9717491865158081, 'log_depth_nll': -0.742541432333683, 'coverage95': 0.8842558149214185, 'mean_sigma_log': 0.2208080520278088}
+saved checkpoint and logs under /scratch/haridas.mahato.ug24/project/monocular_depth_estimation/recurrent_probabilistic/recurrent_seed0
+Starting control, seed 1 at 2026-11-20T02:52:09+05:30
+control ep 1/25 loss -0.4411 val AbsRel 0.2964 coverage95 0.950
+control ep 2/25 loss -0.7480 val AbsRel 0.2865 coverage95 0.919
+control ep 3/25 loss -0.9658 val AbsRel 0.2182 coverage95 0.896
+control ep 4/25 loss -1.1506 val AbsRel 0.2228 coverage95 0.851
+control ep 5/25 loss -1.3063 val AbsRel 0.2007 coverage95 0.843
+control ep 6/25 loss -1.4327 val AbsRel 0.1998 coverage95 0.826
+control ep 7/25 loss -1.5299 val AbsRel 0.1909 coverage95 0.776
+control ep 8/25 loss -1.6193 val AbsRel 0.1939 coverage95 0.751
+control ep 9/25 loss -1.6926 val AbsRel 0.1892 coverage95 0.760
+control ep 10/25 loss -1.7582 val AbsRel 0.1852 coverage95 0.754
+control ep 11/25 loss -1.8205 val AbsRel 0.1828 coverage95 0.712
+control ep 12/25 loss -1.8749 val AbsRel 0.1849 coverage95 0.697
+control ep 13/25 loss -1.9262 val AbsRel 0.1794 coverage95 0.706
+control ep 14/25 loss -1.9803 val AbsRel 0.1807 coverage95 0.688
+control ep 15/25 loss -2.0266 val AbsRel 0.1837 coverage95 0.658
+control ep 16/25 loss -2.0707 val AbsRel 0.1827 coverage95 0.652
+control ep 17/25 loss -2.1089 val AbsRel 0.1804 coverage95 0.655
+control ep 18/25 loss -2.1428 val AbsRel 0.1812 coverage95 0.646
+control ep 19/25 loss -2.1755 val AbsRel 0.1816 coverage95 0.631
+control ep 20/25 loss -2.2015 val AbsRel 0.1785 coverage95 0.628
+control ep 21/25 loss -2.2237 val AbsRel 0.1794 coverage95 0.610
+control ep 22/25 loss -2.2397 val AbsRel 0.1794 coverage95 0.613
+control ep 23/25 loss -2.2505 val AbsRel 0.1786 coverage95 0.615
+control ep 24/25 loss -2.2587 val AbsRel 0.1790 coverage95 0.611
+control ep 25/25 loss -2.2618 val AbsRel 0.1787 coverage95 0.607
+final test: {'AbsRel': 0.18194632232189178, 'RMSE': 0.6280128955841064, 'RMSElog': 0.23124909400939941, 'd1': 0.7172999382019043, 'd2': 0.9196425676345825, 'd3': 0.977005124092102, 'log_depth_nll': 1.0072464615046772, 'coverage95': 0.6376890033620213, 'mean_sigma_log': 0.10952536829545045}
+saved checkpoint and logs under /scratch/haridas.mahato.ug24/project/monocular_depth_estimation/recurrent_probabilistic/control_seed1
+Starting recurrent, seed 1 at 2026-11-20T03:39:47+05:30
+recurrent ep 1/25 loss -0.3836 val AbsRel 0.3088 coverage95 0.988
+recurrent ep 2/25 loss -0.7085 val AbsRel 0.4285 coverage95 0.734
+recurrent ep 3/25 loss -0.9364 val AbsRel 0.2951 coverage95 0.668
+recurrent ep 4/25 loss -1.1332 val AbsRel 0.2944 coverage95 0.611
+recurrent ep 5/25 loss -1.2710 val AbsRel 0.3300 coverage95 0.478
+recurrent ep 6/25 loss -1.3900 val AbsRel 0.3374 coverage95 0.496
+recurrent ep 7/25 loss -1.4895 val AbsRel 0.3386 coverage95 0.499
+recurrent ep 8/25 loss -1.5760 val AbsRel 0.3746 coverage95 0.416
+recurrent ep 9/25 loss -1.6542 val AbsRel 0.3442 coverage95 0.408
+recurrent ep 10/25 loss -1.7226 val AbsRel 0.3615 coverage95 0.399
+recurrent ep 11/25 loss -1.7815 val AbsRel 0.4470 coverage95 0.261
+recurrent ep 12/25 loss -1.8400 val AbsRel 0.4387 coverage95 0.238
+recurrent ep 13/25 loss -1.8912 val AbsRel 0.4384 coverage95 0.219
+recurrent ep 14/25 loss -1.9492 val AbsRel 0.3836 coverage95 0.267
+recurrent ep 15/25 loss -1.9941 val AbsRel 0.4351 coverage95 0.193
+recurrent ep 16/25 loss -2.0426 val AbsRel 0.4510 coverage95 0.180
+recurrent ep 17/25 loss -2.0887 val AbsRel 0.4243 coverage95 0.203
+recurrent ep 18/25 loss -2.1210 val AbsRel 0.4426 coverage95 0.182
+recurrent ep 19/25 loss -2.1579 val AbsRel 0.4534 coverage95 0.168
+recurrent ep 20/25 loss -2.1881 val AbsRel 0.4197 coverage95 0.187
+recurrent ep 21/25 loss -2.2107 val AbsRel 0.4521 coverage95 0.162
+recurrent ep 22/25 loss -2.2288 val AbsRel 0.4625 coverage95 0.145
+recurrent ep 23/25 loss -2.2391 val AbsRel 0.4331 coverage95 0.175
+recurrent ep 24/25 loss -2.2497 val AbsRel 0.4263 coverage95 0.175
+recurrent ep 25/25 loss -2.2533 val AbsRel 0.4349 coverage95 0.169
+final test: {'AbsRel': 0.31620895862579346, 'RMSE': 0.8931447863578796, 'RMSElog': 0.3130681812763214, 'd1': 0.5340918898582458, 'd2': 0.8315327763557434, 'd3': 0.9474775791168213, 'log_depth_nll': 2.563712760256404, 'coverage95': 0.5908540444625171, 'mean_sigma_log': 0.15205582126473796}
+saved checkpoint and logs under /scratch/haridas.mahato.ug24/project/monocular_depth_estimation/recurrent_probabilistic/recurrent_seed1
+Starting control, seed 2 at 2026-11-20T04:29:09+05:30
+control ep 1/25 loss -0.4355 val AbsRel 0.2906 coverage95 0.933
+control ep 2/25 loss -0.7605 val AbsRel 0.2515 coverage95 0.907
+control ep 3/25 loss -0.9792 val AbsRel 0.2248 coverage95 0.872
+control ep 4/25 loss -1.1598 val AbsRel 0.2063 coverage95 0.806
+control ep 5/25 loss -1.3088 val AbsRel 0.2043 coverage95 0.805
+control ep 6/25 loss -1.4275 val AbsRel 0.2007 coverage95 0.806
+control ep 7/25 loss -1.5337 val AbsRel 0.2058 coverage95 0.811
+control ep 8/25 loss -1.6214 val AbsRel 0.1893 coverage95 0.766
+control ep 9/25 loss -1.6906 val AbsRel 0.1917 coverage95 0.692
+control ep 10/25 loss -1.7600 val AbsRel 0.1867 coverage95 0.734
+control ep 11/25 loss -1.8227 val AbsRel 0.1831 coverage95 0.712
+control ep 12/25 loss -1.8807 val AbsRel 0.1822 coverage95 0.707
+control ep 13/25 loss -1.9371 val AbsRel 0.1801 coverage95 0.692
+control ep 14/25 loss -1.9835 val AbsRel 0.1840 coverage95 0.657
+control ep 15/25 loss -2.0323 val AbsRel 0.1756 coverage95 0.664
+control ep 16/25 loss -2.0748 val AbsRel 0.1783 coverage95 0.660
+control ep 17/25 loss -2.1186 val AbsRel 0.1757 coverage95 0.643
+control ep 18/25 loss -2.1523 val AbsRel 0.1773 coverage95 0.625
+control ep 19/25 loss -2.1840 val AbsRel 0.1771 coverage95 0.599
+control ep 20/25 loss -2.2101 val AbsRel 0.1759 coverage95 0.612
+control ep 21/25 loss -2.2319 val AbsRel 0.1733 coverage95 0.604
+control ep 22/25 loss -2.2475 val AbsRel 0.1763 coverage95 0.609
+control ep 23/25 loss -2.2602 val AbsRel 0.1757 coverage95 0.589
+control ep 24/25 loss -2.2665 val AbsRel 0.1756 coverage95 0.590
+control ep 25/25 loss -2.2687 val AbsRel 0.1746 coverage95 0.596
+final test: {'AbsRel': 0.18057088553905487, 'RMSE': 0.6314215660095215, 'RMSElog': 0.2321455180644989, 'd1': 0.7143809199333191, 'd2': 0.918736457824707, 'd3': 0.9769955277442932, 'log_depth_nll': 1.060394785104039, 'coverage95': 0.6264187321978243, 'mean_sigma_log': 0.10615386641854904}
+saved checkpoint and logs under /scratch/haridas.mahato.ug24/project/monocular_depth_estimation/recurrent_probabilistic/control_seed2
+Starting recurrent, seed 2 at 2026-11-20T05:16:43+05:30
+recurrent ep 1/25 loss -0.3812 val AbsRel 0.3087 coverage95 0.817
+recurrent ep 2/25 loss -0.6842 val AbsRel 0.2574 coverage95 0.937
+recurrent ep 3/25 loss -0.9231 val AbsRel 0.2322 coverage95 0.890
+recurrent ep 4/25 loss -1.1147 val AbsRel 0.2039 coverage95 0.827
+recurrent ep 5/25 loss -1.2607 val AbsRel 0.2186 coverage95 0.809
+recurrent ep 6/25 loss -1.3806 val AbsRel 0.2033 coverage95 0.821
+recurrent ep 7/25 loss -1.4818 val AbsRel 0.2101 coverage95 0.828
+recurrent ep 8/25 loss -1.5762 val AbsRel 0.1932 coverage95 0.760
+recurrent ep 9/25 loss -1.6447 val AbsRel 0.1980 coverage95 0.678
+recurrent ep 10/25 loss -1.7088 val AbsRel 0.1946 coverage95 0.718
+recurrent ep 11/25 loss -1.7720 val AbsRel 0.1869 coverage95 0.700
+recurrent ep 12/25 loss -1.8239 val AbsRel 0.1896 coverage95 0.684
+recurrent ep 13/25 loss -1.8802 val AbsRel 0.1872 coverage95 0.661
+recurrent ep 14/25 loss -1.9318 val AbsRel 0.1944 coverage95 0.607
+recurrent ep 15/25 loss -1.9825 val AbsRel 0.1889 coverage95 0.614
+recurrent ep 16/25 loss -2.0284 val AbsRel 0.1888 coverage95 0.603
+recurrent ep 17/25 loss -2.0745 val AbsRel 0.1878 coverage95 0.595
+recurrent ep 18/25 loss -2.1095 val AbsRel 0.1902 coverage95 0.572
+recurrent ep 19/25 loss -2.1439 val AbsRel 0.1904 coverage95 0.557
+recurrent ep 20/25 loss -2.1733 val AbsRel 0.1878 coverage95 0.557
+recurrent ep 21/25 loss -2.1976 val AbsRel 0.1860 coverage95 0.553
+recurrent ep 22/25 loss -2.2169 val AbsRel 0.1882 coverage95 0.565
+recurrent ep 23/25 loss -2.2294 val AbsRel 0.1870 coverage95 0.555
+recurrent ep 24/25 loss -2.2363 val AbsRel 0.1884 coverage95 0.536
+recurrent ep 25/25 loss -2.2395 val AbsRel 0.1880 coverage95 0.548
+final test: {'AbsRel': 0.1845618337392807, 'RMSE': 0.6590399146080017, 'RMSElog': 0.23431982100009918, 'd1': 0.6973630785942078, 'd2': 0.9208357334136963, 'd3': 0.9776518940925598, 'log_depth_nll': 1.5353295428350686, 'coverage95': 0.6087125702917758, 'mean_sigma_log': 0.11158400854317967}
+saved checkpoint and logs under /scratch/haridas.mahato.ug24/project/monocular_depth_estimation/recurrent_probabilistic/recurrent_seed2
+All six runs completed at 2026-11-20T06:06:25+05:30
