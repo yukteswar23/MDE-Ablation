@@ -137,15 +137,13 @@ results/                 summary.md, efficiency.json, figures/
 | E1 | `experiments/E1_dysample` | DySample | — |
 | E1R (E1 + RNN) | `experiments/E1R_rnn_dysample` | DySample | 4-dir GRU |
 
+## Recurrent probabilistic experiment
+
+Part of the same ablation study: a three-seed comparison of a one-step control versus three-step shared ConvGRU
+refinement, with its own code, checkpoints, Slurm output, CPU/GPU benchmarks and paper-comparison figures. It is
+documented in [`experiments/recurrent_probabilistic/`](experiments/recurrent_probabilistic/README.md).
+
 ## Reproducing
-
-### Separate recurrent probabilistic experiment
-
-The separate three-seed comparison of one-step control versus three-step
-shared ConvGRU refinement, including its checkpoints, Slurm output, Plaksha
-CPU/GPU benchmarks, and paper comparison figures, is documented in
-[`experiments/recurrent_probabilistic/`](experiments/recurrent_probabilistic/README.md).
-It is independent of the four-model E0/E0R/E1/E1R ablation above.
 
 ```bash
 pip install -r requirements.txt
