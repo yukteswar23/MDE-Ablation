@@ -118,6 +118,7 @@ analysis/
   compare.py             results tables, paired statistics, figures -> results/summary.md
   qualitative.py         prediction / error-map figure
   common.py              shared paths, colours, paired bootstrap / permutation test
+  report_20261126T195444Z/  recurrent probabilistic report: comparison figures + paper comparison (copy of run_records/)
 scripts/run_all.sbatch   SLURM job: train + evaluate all four sequentially, then run the analysis
 experiments/<run>/       one folder per experiment
   RESULTS.md             human-readable metrics
