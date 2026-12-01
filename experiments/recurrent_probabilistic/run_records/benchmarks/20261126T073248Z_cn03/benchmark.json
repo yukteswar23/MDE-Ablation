@@ -1,0 +1,338 @@
+{
+  "metadata": {
+    "host": "cn03",
+    "cpu": "AMD EPYC 9335 32-Core Processor",
+    "cpu_affinity_count": 8,
+    "gpu": {
+      "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+      "total_memory_bytes_visible_to_process": 25367150592,
+      "compute_capability": "12.0",
+      "cuda_visible_devices": "0",
+      "slurm_job_gpus": "1",
+      "slurm_gres": null
+    },
+    "input_shape": [
+      1,
+      3,
+      240,
+      320
+    ],
+    "batch_size": 1,
+    "precision": "float32",
+    "warmup": 30,
+    "measured_runs": 150,
+    "pytorch": "2.13.0+cu130",
+    "cuda_runtime": "13.0",
+    "cudnn": 92000,
+    "slurm_job_id": "17348",
+    "slurm_partition": "rtx"
+  },
+  "models": [
+    {
+      "run_name": "control_seed0",
+      "variant": "control",
+      "seed": 0,
+      "params_M": 1.248362,
+      "test_metrics": {
+        "AbsRel": 0.1783934235572815,
+        "RMSE": 0.6229547262191772,
+        "RMSElog": 0.2287379801273346,
+        "d1": 0.7222814559936523,
+        "d2": 0.9217895865440369,
+        "d3": 0.9776058197021484,
+        "log_depth_nll": 1.1855113453592034,
+        "coverage95": 0.622982004982069,
+        "mean_sigma_log": 0.10446380290689819
+      },
+      "loss_used_for_training": "Gaussian NLL in log-depth space",
+      "test_log_depth_nll": 1.1855113453592034,
+      "cpu": {
+        "1": {
+          "mean_ms": 23.2731159698839,
+          "median_ms": 23.184943478554487,
+          "p90_ms": 23.767433664761484,
+          "fps_at_median": 43.1314400625982
+        },
+        "4": {
+          "mean_ms": 10.994518475296596,
+          "median_ms": 10.978160076774657,
+          "p90_ms": 11.3170929485932,
+          "fps_at_median": 91.08994521910782
+        }
+      },
+      "gpu": {
+        "device_only_cuda_event": {
+          "mean_ms": 1.8479505062103272,
+          "median_ms": 1.8380320072174072,
+          "p90_ms": 1.8623679757118226,
+          "fps_at_median": 544.060166565814
+        },
+        "host_to_device_plus_model": {
+          "mean_ms": 1.8970913005371888,
+          "median_ms": 1.885248115286231,
+          "p90_ms": 1.91830825060606,
+          "fps_at_median": 530.4341597753955
+        }
+      },
+      "complexity": {
+        "macs": null,
+        "tool": null
+      }
+    },
+    {
+      "run_name": "control_seed1",
+      "variant": "control",
+      "seed": 1,
+      "params_M": 1.248362,
+      "test_metrics": {
+        "AbsRel": 0.18194632232189178,
+        "RMSE": 0.6280128955841064,
+        "RMSElog": 0.23124909400939941,
+        "d1": 0.7172999382019043,
+        "d2": 0.9196425676345825,
+        "d3": 0.977005124092102,
+        "log_depth_nll": 1.0072464615046772,
+        "coverage95": 0.6376890033620213,
+        "mean_sigma_log": 0.10952536829545045
+      },
+      "loss_used_for_training": "Gaussian NLL in log-depth space",
+      "test_log_depth_nll": 1.0072464615046772,
+      "cpu": {
+        "1": {
+          "mean_ms": 21.236621832164627,
+          "median_ms": 21.03024802636355,
+          "p90_ms": 21.89504725392908,
+          "fps_at_median": 47.5505566432882
+        },
+        "4": {
+          "mean_ms": 8.794587397327026,
+          "median_ms": 8.741877973079681,
+          "p90_ms": 8.921740599907935,
+          "fps_at_median": 114.39189646429135
+        }
+      },
+      "gpu": {
+        "device_only_cuda_event": {
+          "mean_ms": 1.8547754645347596,
+          "median_ms": 1.8499199748039246,
+          "p90_ms": 1.8720320463180542,
+          "fps_at_median": 540.5639236399895
+        },
+        "host_to_device_plus_model": {
+          "mean_ms": 1.8914784987767537,
+          "median_ms": 1.8840259872376919,
+          "p90_ms": 1.9090412883087993,
+          "fps_at_median": 530.7782412631012
+        }
+      },
+      "complexity": {
+        "macs": null,
+        "tool": null
+      }
+    },
+    {
+      "run_name": "control_seed2",
+      "variant": "control",
+      "seed": 2,
+      "params_M": 1.248362,
+      "test_metrics": {
+        "AbsRel": 0.18057088553905487,
+        "RMSE": 0.6314215660095215,
+        "RMSElog": 0.2321455180644989,
+        "d1": 0.7143809199333191,
+        "d2": 0.918736457824707,
+        "d3": 0.9769955277442932,
+        "log_depth_nll": 1.060394785104039,
+        "coverage95": 0.6264187321978243,
+        "mean_sigma_log": 0.10615386641854904
+      },
+      "loss_used_for_training": "Gaussian NLL in log-depth space",
+      "test_log_depth_nll": 1.060394785104039,
+      "cpu": {
+        "1": {
+          "mean_ms": 21.54170110045622,
+          "median_ms": 21.3334106374532,
+          "p90_ms": 21.99238035827875,
+          "fps_at_median": 46.87483014293025
+        },
+        "4": {
+          "mean_ms": 8.623628546483815,
+          "median_ms": 8.55474907439202,
+          "p90_ms": 8.874655375257134,
+          "fps_at_median": 116.894135795686
+        }
+      },
+      "gpu": {
+        "device_only_cuda_event": {
+          "mean_ms": 1.8405399457613627,
+          "median_ms": 1.827567994594574,
+          "p90_ms": 1.8790624499320983,
+          "fps_at_median": 547.1752640436446
+        },
+        "host_to_device_plus_model": {
+          "mean_ms": 1.8822443842266996,
+          "median_ms": 1.8684330862015486,
+          "p90_ms": 1.89430620521307,
+          "fps_at_median": 535.2078205984678
+        }
+      },
+      "complexity": {
+        "macs": null,
+        "tool": null
+      }
+    },
+    {
+      "run_name": "recurrent_seed0",
+      "variant": "recurrent",
+      "seed": 0,
+      "params_M": 1.248362,
+      "test_metrics": {
+        "AbsRel": 0.2108885794878006,
+        "RMSE": 0.6968501210212708,
+        "RMSElog": 0.2526560127735138,
+        "d1": 0.6587964296340942,
+        "d2": 0.9001854658126831,
+        "d3": 0.9717491865158081,
+        "log_depth_nll": -0.742541432333683,
+        "coverage95": 0.8842558149214185,
+        "mean_sigma_log": 0.2208080520278088
+      },
+      "loss_used_for_training": "Gaussian NLL in log-depth space",
+      "test_log_depth_nll": -0.742541432333683,
+      "cpu": {
+        "1": {
+          "mean_ms": 31.281872373074293,
+          "median_ms": 31.272363965399563,
+          "p90_ms": 31.80377376265824,
+          "fps_at_median": 31.977115676525834
+        },
+        "4": {
+          "mean_ms": 12.633606820988158,
+          "median_ms": 12.608171440660954,
+          "p90_ms": 12.915130145847797,
+          "fps_at_median": 79.31364232366255
+        }
+      },
+      "gpu": {
+        "device_only_cuda_event": {
+          "mean_ms": 2.4958572737375895,
+          "median_ms": 2.4878560304641724,
+          "p90_ms": 2.5150272130966185,
+          "fps_at_median": 401.9525196614471
+        },
+        "host_to_device_plus_model": {
+          "mean_ms": 2.5903056856865683,
+          "median_ms": 2.5537554174661636,
+          "p90_ms": 2.7110457653179765,
+          "fps_at_median": 391.5801776319676
+        }
+      },
+      "complexity": {
+        "macs": null,
+        "tool": null
+      }
+    },
+    {
+      "run_name": "recurrent_seed1",
+      "variant": "recurrent",
+      "seed": 1,
+      "params_M": 1.248362,
+      "test_metrics": {
+        "AbsRel": 0.31620895862579346,
+        "RMSE": 0.8931447863578796,
+        "RMSElog": 0.3130681812763214,
+        "d1": 0.5340918898582458,
+        "d2": 0.8315327763557434,
+        "d3": 0.9474775791168213,
+        "log_depth_nll": 2.563712760256404,
+        "coverage95": 0.5908540444625171,
+        "mean_sigma_log": 0.15205582126473796
+      },
+      "loss_used_for_training": "Gaussian NLL in log-depth space",
+      "test_log_depth_nll": 2.563712760256404,
+      "cpu": {
+        "1": {
+          "mean_ms": 31.858474236602586,
+          "median_ms": 31.809841049835086,
+          "p90_ms": 32.39790485240519,
+          "fps_at_median": 31.4368122252904
+        },
+        "4": {
+          "mean_ms": 12.559406065071622,
+          "median_ms": 12.508828425779939,
+          "p90_ms": 12.877555028535426,
+          "fps_at_median": 79.94353795268792
+        }
+      },
+      "gpu": {
+        "device_only_cuda_event": {
+          "mean_ms": 2.4653582922617594,
+          "median_ms": 2.4535839557647705,
+          "p90_ms": 2.494816040992737,
+          "fps_at_median": 407.56706027950236
+        },
+        "host_to_device_plus_model": {
+          "mean_ms": 2.516661101641754,
+          "median_ms": 2.5020979810506105,
+          "p90_ms": 2.5480631040409207,
+          "fps_at_median": 399.66460449326934
+        }
+      },
+      "complexity": {
+        "macs": null,
+        "tool": null
+      }
+    },
+    {
+      "run_name": "recurrent_seed2",
+      "variant": "recurrent",
+      "seed": 2,
+      "params_M": 1.248362,
+      "test_metrics": {
+        "AbsRel": 0.1845618337392807,
+        "RMSE": 0.6590399146080017,
+        "RMSElog": 0.23431982100009918,
+        "d1": 0.6973630785942078,
+        "d2": 0.9208357334136963,
+        "d3": 0.9776518940925598,
+        "log_depth_nll": 1.5353295428350686,
+        "coverage95": 0.6087125702917758,
+        "mean_sigma_log": 0.11158400854317967
+      },
+      "loss_used_for_training": "Gaussian NLL in log-depth space",
+      "test_log_depth_nll": 1.5353295428350686,
+      "cpu": {
+        "1": {
+          "mean_ms": 32.980347581518195,
+          "median_ms": 31.60361899062991,
+          "p90_ms": 43.81670586299151,
+          "fps_at_median": 31.64194582577672
+        },
+        "4": {
+          "mean_ms": 12.523797191679478,
+          "median_ms": 12.466795509681106,
+          "p90_ms": 12.727573211304843,
+          "fps_at_median": 80.21307474109516
+        }
+      },
+      "gpu": {
+        "device_only_cuda_event": {
+          "mean_ms": 2.458743451436361,
+          "median_ms": 2.4451040029525757,
+          "p90_ms": 2.4992095708847044,
+          "fps_at_median": 408.9805582062988
+        },
+        "host_to_device_plus_model": {
+          "mean_ms": 2.514117886312306,
+          "median_ms": 2.5005111237987876,
+          "p90_ms": 2.544316975399852,
+          "fps_at_median": 399.9182369086187
+        }
+      },
+      "complexity": {
+        "macs": null,
+        "tool": null
+      }
+    }
+  ]
+}
